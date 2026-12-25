@@ -1,0 +1,18 @@
+Last updated: Thu, 24 Dec 2026 16:25:17 – IRN
+
+ /**
+ * CREDITS
+ *  - Dìana-Cl
+ *
+ * PROXYIP CHECKERS
+ *  - https://proxyip.victoriacross.ir
+ *  - https://checker-3j2.pages.dev
+ *  - https://proxy-ip.vauth.workers.dev
+ *  - https://check.proxyip.cmliussss.net
+ *  - https://t.me/ProxyIPChecker_Bot
+ *
+ * STAY IN TOUCH
+ *  - Telegram: https://telegram.me/NiREvil_GP
+ *  - Proxy Land: https://github.com/NiREvil/vless/blob/main/sub/ProxyIP.md
+ */
+

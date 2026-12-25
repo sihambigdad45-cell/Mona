@@ -1,0 +1,70 @@
+name: Spring
+
+on:
+  push:
+    branches: 'main'
+    paths:
+      - '**/spring.*'
+      - '**/singbox-template.*'
+  schedule:
+    - cron: '30 2,10,18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: spring
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        python-version: ['3.13']
+        dummy: ['single']
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          submodules: 'recursive'
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+          architecture: x64
+          cache: 'pip'
+          cache-dependency-path: 'edge/requirements.txt'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f edge/requirements.txt ]; then
+            pip install -r edge/requirements.txt
+          else
+            echo "requirements.txt not found, skipping dependency installation."
+          fi
+
+      - name: Run Script
+        run: python edge/spring.py
+
+      - name: Commit and push if changed
+        run: |
+          git config --local user.name "Diana-Cl"
+          git config --local user.email "135276904+Diana-Cl@users.noreply.github.com"
+          git add *.json
+
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            echo "Changes detected. Committing and pushing..."
+            git commit -m "Automated config refresh completed at: $(TZ='Asia/Tehran' date '+%H:%M:%S')" -m "MASQUE accounts, certificates and endpoints have been renewed"
+            git -c committer.name="NiREvil" -c committer.email="126243832+NiREvil@users.noreply.github.com" commit --amend --no-edit
+            git push
+          fi
