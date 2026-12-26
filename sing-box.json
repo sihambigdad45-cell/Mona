@@ -61,22 +61,22 @@
       "capsule_include_context_id": false,
       "tls": {
         "enabled": true,
-        "server_name": "www.ox.ac.uk",
+        "server_name": "tgju.org",
         "client_certificate": [
           "-----BEGIN CERTIFICATE-----",
-          "MIH/MIGmoAMCAQICFDGYrVyHb3GbYl2iT21/Kd3lZ7TmMAoGCCqGSM49BAMCMAAw",
-          "HhcNMjYxMjI0MTkxODAyWhcNMjcwMTI0MTkxODAyWjAAMFkwEwYHKoZIzj0CAQYI",
-          "KoZIzj0DAQcDQgAEWoULe/pwRsosxzZogKCxsW789CBfbksrlfvig0cF4Sd26grL",
-          "dk5eoZdlI1CI7drOdsGfOHm3ZjbuuLiRaU53vzAKBggqhkjOPQQDAgNIADBFAiEA",
-          "lysBr+oZLp4W/f24dC+wB49y2IgZD5m+jkKoScYIK+wCIBqMYiSHo96fZMYkUNrq",
-          "QOCMbDbsdlepoK6v4XIaKuCX",
+          "MIIBADCBpqADAgECAhQu1U5C34dHzf9S3GO6prhGGsfTkTAKBggqhkjOPQQDAjAA",
+          "MB4XDTI2MTIyNTAzMTUxNFoXDTI3MDEyNTAzMTUxNFowADBZMBMGByqGSM49AgEG",
+          "CCqGSM49AwEHA0IABMvlt12co/EokvRjx4L0Vx2w7KTragao1/2s4UgrAYz87fIl",
+          "iabEPcnihO9dbU0I5xcJwLb5LL3CKT/aVEmWTLAwCgYIKoZIzj0EAwIDSQAwRgIh",
+          "AIIjE0N077b+39ZByg1eZzZSDchaprB1xCa1+8mbDoLbAiEAjT/wmpOyh9eKwiP0",
+          "uWrzOLOi+X8IKonwTqcqiqo3tuk=",
           "-----END CERTIFICATE-----"
         ],
         "client_key": [
           "-----BEGIN EC PRIVATE KEY-----",
-          "MHcCAQEEIIKaK4i6rV6xjBgx9qwai16YSkjt15B5GUaNpzUPVO9zoAoGCCqGSM49",
-          "AwEHoUQDQgAEWoULe/pwRsosxzZogKCxsW789CBfbksrlfvig0cF4Sd26grLdk5e",
-          "oZdlI1CI7drOdsGfOHm3ZjbuuLiRaU53vw==",
+          "MHcCAQEEIGtnlqR9QpgRp59lr/8m7ileJGPdICPoKOKNLB+hk1AXoAoGCCqGSM49",
+          "AwEHoUQDQgAEy+W3XZyj8SiS9GPHgvRXHbDspOtqBqjX/azhSCsBjPzt8iWJpsQ9",
+          "yeKE711tTQjnFwnAtvksvcIpP9pUSZZMsA==",
           "-----END EC PRIVATE KEY-----"
         ],
         "certificate_public_key_sha256": [
@@ -85,7 +85,7 @@
       },
       "address": [
         "172.16.0.2/32",
-        "2606:4700:110:8676:e6a4:9af0:44e:14a3/128"
+        "2606:4700:110:82d9:826b:d794:bc6c:23e3/128"
       ],
       "mtu": 1280
     },
@@ -107,22 +107,22 @@
       "capsule_include_context_id": false,
       "tls": {
         "enabled": true,
-        "server_name": "speed.cloudflare.com",
+        "server_name": "chat.openai.com",
         "client_certificate": [
           "-----BEGIN CERTIFICATE-----",
-          "MIIBADCBpqADAgECAhQs5QBn2D8ggF2eT2RasOwtQjgdzDAKBggqhkjOPQQDAjAA",
-          "MB4XDTI2MTIyNDE5MTgwMloXDTI3MDEyNDE5MTgwMlowADBZMBMGByqGSM49AgEG",
-          "CCqGSM49AwEHA0IABFqFC3v6cEbKLMc2aICgsbFu/PQgX25LK5X74oNHBeEnduoK",
-          "y3ZOXqGXZSNQiO3aznbBnzh5t2Y27ri4kWlOd78wCgYIKoZIzj0EAwIDSQAwRgIh",
-          "AM+SDx2iMd4PGZE3d0Ktr7GlmQ70CBrpn5eBOrAvPF47AiEA6YcwLq/hakwkds6l",
-          "D7R5Ry0IzLQtrrtIpud6fOykysQ=",
+          "MIIBADCBpqADAgECAhRDwaBlv3LJ+IQ8Tv8vM7/hn7tXBjAKBggqhkjOPQQDAjAA",
+          "MB4XDTI2MTIyNTAzMTUxNFoXDTI3MDEyNTAzMTUxNFowADBZMBMGByqGSM49AgEG",
+          "CCqGSM49AwEHA0IABMvlt12co/EokvRjx4L0Vx2w7KTragao1/2s4UgrAYz87fIl",
+          "iabEPcnihO9dbU0I5xcJwLb5LL3CKT/aVEmWTLAwCgYIKoZIzj0EAwIDSQAwRgIh",
+          "AKGiCl5PFc2vaAW5plOCr/JXo1HWw5uaVi3Mxyw0dYFjAiEA/XLbM6XiKaAmhjFC",
+          "IIv2OKaqABGfTk0V4R6eB5oK32o=",
           "-----END CERTIFICATE-----"
         ],
         "client_key": [
           "-----BEGIN EC PRIVATE KEY-----",
-          "MHcCAQEEIIKaK4i6rV6xjBgx9qwai16YSkjt15B5GUaNpzUPVO9zoAoGCCqGSM49",
-          "AwEHoUQDQgAEWoULe/pwRsosxzZogKCxsW789CBfbksrlfvig0cF4Sd26grLdk5e",
-          "oZdlI1CI7drOdsGfOHm3ZjbuuLiRaU53vw==",
+          "MHcCAQEEIGtnlqR9QpgRp59lr/8m7ileJGPdICPoKOKNLB+hk1AXoAoGCCqGSM49",
+          "AwEHoUQDQgAEy+W3XZyj8SiS9GPHgvRXHbDspOtqBqjX/azhSCsBjPzt8iWJpsQ9",
+          "yeKE711tTQjnFwnAtvksvcIpP9pUSZZMsA==",
           "-----END EC PRIVATE KEY-----"
         ],
         "certificate_public_key_sha256": [
@@ -131,7 +131,7 @@
       },
       "address": [
         "172.16.0.2/32",
-        "2606:4700:110:8676:e6a4:9af0:44e:14a3/128"
+        "2606:4700:110:82d9:826b:d794:bc6c:23e3/128"
       ],
       "mtu": 1280
     },
@@ -153,22 +153,22 @@
       "capsule_include_context_id": false,
       "tls": {
         "enabled": true,
-        "server_name": "consumer-masque.cloudflareclient.com",
+        "server_name": "www.hku.hk",
         "client_certificate": [
           "-----BEGIN CERTIFICATE-----",
-          "MIH/MIGmoAMCAQICFGrORYr1o/NF8JtkhMPc9kttj/1vMAoGCCqGSM49BAMCMAAw",
-          "HhcNMjYxMjI0MTkxODAyWhcNMjcwMTI0MTkxODAyWjAAMFkwEwYHKoZIzj0CAQYI",
-          "KoZIzj0DAQcDQgAE8RyEBJ85JLakoStXuOzcsAtnViXdZ08TF1aKqGy2d2j1VGDD",
-          "ugPAG+Kni5KwrgkS4GiU5zLCcydeMs+xM2RPWTAKBggqhkjOPQQDAgNIADBFAiEA",
-          "itR0CD2sOrrkYMAnDr6LzEIjpWgQIs9bi9y9ks8TT9ECICDB3tVmlkU19CRvhUGS",
-          "mjuX3vBhnhDrOSkWrfIyxVLP",
+          "MIH/MIGmoAMCAQICFDsz7fjYfuAMVSrnj+mfKgHbg7izMAoGCCqGSM49BAMCMAAw",
+          "HhcNMjYxMjI1MDMxNTE0WhcNMjcwMTI1MDMxNTE0WjAAMFkwEwYHKoZIzj0CAQYI",
+          "KoZIzj0DAQcDQgAEk3DE3umBCi83DN8Q//oxf87XgfykPkI+hanHlMewIUqnKMCt",
+          "6nOTOUp+InSuj7iRHHhJ40NA8JB5Vkcmvhh17TAKBggqhkjOPQQDAgNIADBFAiEA",
+          "3TZaFJkOZpNPVf6sRbwk43A6QgjmX7M7vFo7Ua5MUtECIBynMB/xeqtRgZW0dK8H",
+          "VG1n+4MoRQBRTGiqTtoqGM84",
           "-----END CERTIFICATE-----"
         ],
         "client_key": [
           "-----BEGIN EC PRIVATE KEY-----",
-          "MHcCAQEEIP88j51EgAWU4R9piZIYnO97eu5AMYafnJ8LQqy7HG53oAoGCCqGSM49",
-          "AwEHoUQDQgAE8RyEBJ85JLakoStXuOzcsAtnViXdZ08TF1aKqGy2d2j1VGDDugPA",
-          "G+Kni5KwrgkS4GiU5zLCcydeMs+xM2RPWQ==",
+          "MHcCAQEEICoRYbGkwa2tyBn3lYYUMqAH1p+iVS2mywMYS4a37k4goAoGCCqGSM49",
+          "AwEHoUQDQgAEk3DE3umBCi83DN8Q//oxf87XgfykPkI+hanHlMewIUqnKMCt6nOT",
+          "OUp+InSuj7iRHHhJ40NA8JB5Vkcmvhh17Q==",
           "-----END EC PRIVATE KEY-----"
         ],
         "certificate_public_key_sha256": [
@@ -177,7 +177,7 @@
       },
       "address": [
         "172.16.0.2/32",
-        "2606:4700:110:8dd0:1cc0:cb18:ecdf:bae1/128"
+        "2606:4700:110:8da0:b007:d65c:4463:f6f/128"
       ],
       "mtu": 1280
     },
@@ -199,22 +199,22 @@
       "capsule_include_context_id": false,
       "tls": {
         "enabled": true,
-        "server_name": "profile.activision.com",
+        "server_name": "zt-masque.cloudflareclient.com",
         "client_certificate": [
           "-----BEGIN CERTIFICATE-----",
-          "MIH/MIGmoAMCAQICFEdjgf6gr+22WTl9kVbH/xy2aFnzMAoGCCqGSM49BAMCMAAw",
-          "HhcNMjYxMjI0MTkxODAyWhcNMjcwMTI0MTkxODAyWjAAMFkwEwYHKoZIzj0CAQYI",
-          "KoZIzj0DAQcDQgAE8RyEBJ85JLakoStXuOzcsAtnViXdZ08TF1aKqGy2d2j1VGDD",
-          "ugPAG+Kni5KwrgkS4GiU5zLCcydeMs+xM2RPWTAKBggqhkjOPQQDAgNIADBFAiBe",
-          "x/HYRJD1YzEfbiNpjqbt19FpBa/PD79HitcObLAhAwIhAPVlTckg+p5jAWqcieLF",
-          "VtigiCm1dfWZgDTrOFYMriis",
+          "MIIBADCBpqADAgECAhQkHP9UiSLN9oKrILq707LIkhNu8DAKBggqhkjOPQQDAjAA",
+          "MB4XDTI2MTIyNTAzMTUxNFoXDTI3MDEyNTAzMTUxNFowADBZMBMGByqGSM49AgEG",
+          "CCqGSM49AwEHA0IABJNwxN7pgQovNwzfEP/6MX/O14H8pD5CPoWpx5THsCFKpyjA",
+          "repzkzlKfiJ0ro+4kRx4SeNDQPCQeVZHJr4Yde0wCgYIKoZIzj0EAwIDSQAwRgIh",
+          "AI9Rj9gIZeqnGU352GerLKfCXBsy15BImz/QkeJld21kAiEAgzI4wycRJRBbBGrn",
+          "MHj9qvW+pabkTLb5QD0Y5vdvyQc=",
           "-----END CERTIFICATE-----"
         ],
         "client_key": [
           "-----BEGIN EC PRIVATE KEY-----",
-          "MHcCAQEEIP88j51EgAWU4R9piZIYnO97eu5AMYafnJ8LQqy7HG53oAoGCCqGSM49",
-          "AwEHoUQDQgAE8RyEBJ85JLakoStXuOzcsAtnViXdZ08TF1aKqGy2d2j1VGDDugPA",
-          "G+Kni5KwrgkS4GiU5zLCcydeMs+xM2RPWQ==",
+          "MHcCAQEEICoRYbGkwa2tyBn3lYYUMqAH1p+iVS2mywMYS4a37k4goAoGCCqGSM49",
+          "AwEHoUQDQgAEk3DE3umBCi83DN8Q//oxf87XgfykPkI+hanHlMewIUqnKMCt6nOT",
+          "OUp+InSuj7iRHHhJ40NA8JB5Vkcmvhh17Q==",
           "-----END EC PRIVATE KEY-----"
         ],
         "certificate_public_key_sha256": [
@@ -223,7 +223,7 @@
       },
       "address": [
         "172.16.0.2/32",
-        "2606:4700:110:8dd0:1cc0:cb18:ecdf:bae1/128"
+        "2606:4700:110:8da0:b007:d65c:4463:f6f/128"
       ],
       "mtu": 1280
     }
